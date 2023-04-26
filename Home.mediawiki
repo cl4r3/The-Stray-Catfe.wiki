@@ -1,10 +1,14 @@
 Welcome to the The Stray Catfe wiki! This homepage contains links to all the sub-pages you may be looking for.
 
-'''Tabitha'''
+<ol>
+<li>Tabitha</li>
+<ul>
 Insert about here.
- • Gifts
- • Schedule
- • Events
+<li>Gifts</li>
+<li>Schedule</li>
+<li>Events</li>
+</ul>
+</ol>
 
 '''Theo'''
 Insert about here.
