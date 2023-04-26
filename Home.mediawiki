@@ -18,6 +18,8 @@
  • Foraging
  • Fishing
 <hr>
+<p><small>
 "The Stray Catfe"<br/>
 Created by: Sierra Schedin<br/>
 Maintained by: ch20youk/moetrash
+</small></p>
