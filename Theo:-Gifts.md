@@ -15,21 +15,57 @@ Below are Theo's gift tastes, in addition to all [universal gift tastes](https:/
 
 ### Liked Gifts
 > "Oh, I actually really like this. Thanks, [Player]."
-
-| Image      | Name          | Description |
-|:----------:|:-------------:|-------------|
-| All seeds |
-| ![alt text](https://stardewvalleywiki.com/mediawiki/images/f/f2/Truffle.png "Truffle") | [Truffle](https://stardewvalleywiki.com/Truffle) | _A gourmet type of mushroom with a unique taste._ |
-| ![alt text](https://stardewvalleywiki.com/mediawiki/images/3/37/Poppy.png "Poppy") | [Poppy](https://stardewvalleywiki.com/Poppy) | _In addition to its colorful flower, the Poppy has culinary and medicinal uses._ |
+<table>
+    <thead>
+        <tr>
+            <th>Image</th>
+            <th>Name</th>
+            <th>Description</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td colspan=3>All <a href="https://stardewvalleywiki.com/Crops">seeds</a></td>
+        </tr>
+        <tr>
+            <td><img src="https://stardewvalleywiki.com/mediawiki/images/f/f2/Truffle.png" alt="Truffle"></td>
+            <td><a href="https://stardewvalleywiki.com/Truffle">Truffle</a></td>
+            <td><i>A gourmet type of mushroom with a unique taste.</i></td>
+        </tr>
+        <tr>
+            <td><img src="https://stardewvalleywiki.com/mediawiki/images/3/37/Poppy.png" alt="Poppy"></td>
+            <td><a href="https://stardewvalleywiki.com/Poppy">Poppy</a></td>
+            <td><i>In addition to its colorful flower, the Poppy has culinary and medicinal uses.</i></td>
+        </tr>
+    </tbody>
+</table>
 
 <br/>
 
 ### Neutral Gifts
 > "Huh. Thanks."
 
-| Image      | Name          | Description |
-|:----------:|:-------------:|-------------|
-| ![alt text](https://stardewvalleywiki.com/mediawiki/images/e/e1/Red_Mushroom.png "Red Mushroom") | [Red Mushroom](https://stardewvalleywiki.com/Red_Mushroom) | _A spotted mushroom sometimes found in caves._ |
+<table>
+    <thead>
+        <tr>
+            <th>Image</th>
+            <th>Name</th>
+            <th>Description</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td colspan=3>
+                All <a href="https://stardewvalleywiki.com/Minerals">minerals</a><br/>
+                All <a href="https://stardewvalleywiki.com/Fertilizer#Types_of_Fertilizer">fertilizer</a></td>
+        </tr>
+        <tr>
+            <td><img src="https://stardewvalleywiki.com/mediawiki/images/e/e1/Red_Mushroom.png" alt="Red Mushroom"></td>
+            <td><a href="https://stardewvalleywiki.com/Red_Mushroom">Red Mushroom</a></td>
+            <td><i>A spotted mushroom sometimes found in caves.</i></td>
+        </tr>
+    </tbody>
+</table>
 
 <br/>
 
