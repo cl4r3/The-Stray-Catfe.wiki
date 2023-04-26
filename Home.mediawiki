@@ -8,13 +8,14 @@ Insert about here.
 <li>Schedule</li>
 <li>Events</li>
 </ul>
-</ol>
-
-'''Theo'''
+<li>Theo</li>
 Insert about here.
- • Gifts
- • Schedule
- • Events
+<ul>
+<li>Gifts</li>
+<li>Schedule</li>
+<li>Events</li>
+</ul>
+</ol>
 
 '''Café'''
 Insert blurb about hours here.
