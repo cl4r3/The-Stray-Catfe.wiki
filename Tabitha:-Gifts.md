@@ -1,4 +1,4 @@
-Below are Tabitha's gift tastes, in addition to all universal gift tastes.
+Below are Tabitha's gift tastes, in addition to all [universal gift tastes.](https://stardewvalleywiki.com/Friendship#Universal_Gifts)
 <br/><br/>
 ### Loved Gifts
 > "Oh my gosh, this is perfect! You're so thoughtful, [Player]. Thank you so much!"
