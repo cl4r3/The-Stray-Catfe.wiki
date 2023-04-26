@@ -2,22 +2,23 @@
 <br/><br/>
 '''Tabitha'''
 <br/>Birthday: Fall 8
- • Gifts
- • Schedule
- • Events
+* Gifts
+* Schedule
+* Events
 <br/>
 '''Theo'''
 <br/>Birthday: Fall 8
- • Gifts
- • Schedule
- • Events
+* Gifts
+* Schedule
+* Events
 <br/>
 '''Café'''
 <br/>Insert blurb about hours here.
- • Menu
- • Foraging
- • Fishing
+* Menu
+* Foraging
+* Fishing
 <hr>
-<sup>"The Stray Catfe"<br/>
+<sup>'''Credits:'''<br/>
+"The Stray Catfe"<br/>
 Created by: Sierra Schedin<br/>
 Maintained by: ch20youk/moetrash</sup>
