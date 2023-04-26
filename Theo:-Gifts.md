@@ -88,3 +88,4 @@ Below are Theo's gift tastes, in addition to all [universal gift tastes](https:/
 | ![alt text](https://stardewvalleywiki.com/mediawiki/images/7/78/Escargot.png "Escargot") | [Escargot](https://stardewvalleywiki.com/Escargot) | _Butter-soaked snails cooked to perfection._ |
 | ![alt text](https://stardewvalleywiki.com/mediawiki/images/6/63/Crab.png "Crab") | [Crab](https://stardewvalleywiki.com/Crab) | _A marine crustacean with two powerful pincers._ |
 | ![alt text](https://stardewvalleywiki.com/mediawiki/images/7/70/Crab_Cakes.png "Crab Cakes") | [Crab Cakes](https://stardewvalleywiki.com/Crab_Cakes) | _Crab, bread crumbs, and egg formed into patties then fried to a golden brown._ |
+<hr>
