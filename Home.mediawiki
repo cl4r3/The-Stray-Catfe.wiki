@@ -1,22 +1,23 @@
+==Home==
 ''Meet Theo and Tabitha, a pair of twins who have just moved to the valley. Bubbly Tabitha came to Pelican Town to start a cafe with her pragmatic twin brother Theo in tow. Tabitha's go-getter attitude is inspiring, but can she really succeed on that alone? And is this really what Theo wants to do with his life? Talk to, befriend, and even romance your new neighbors to find out.''
-<br/><br/>
+<div style="clear: both;"></div>
 '''Tabitha'''
 <br/>Birthday: Fall 8
-* Gifts
-* Schedule
-* Events
-<br/>
+* [[Tabitha: Gifts|Gifts]]
+* [[Tabitha: Schedule|Schedule]]
+* [[Tabitha: Events|Events]]
+<div style="clear: both;"></div>
 '''Theo'''
 <br/>Birthday: Fall 8
-* Gifts
-* Schedule
-* Events
-<br/>
+* [[Theo: Gifts|Gifts]]
+* [[Theo: Schedule|Schedule]]
+* [[Theo: Events|Events]]
+<div style="clear: both;"></div>
 '''Café'''
 <br/>Insert blurb about hours here.
-* Menu
-* Foraging
-* Fishing
+* [[Menu]]
+* [[Foraging]]
+* [[Fishing]]
 <hr>
 <sup>'''Credits:'''<br/>
 "The Stray Catfe"<br/>
