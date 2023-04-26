@@ -64,3 +64,4 @@ Below are Tabitha's gift tastes, in addition to all [universal gift tastes.](htt
 | ![alt text](https://stardewvalleywiki.com/mediawiki/images/7/7e/Pale_Broth.png "Pale Broth") | [Pale Broth](https://stardewvalleywiki.com/Pale_Broth) | _A delicate broth with a hint of sulfur._ |
 | ![alt text](https://stardewvalleywiki.com/mediawiki/images/7/78/Escargot.png "Escargot") | [Escargot](https://stardewvalleywiki.com/Escargot) | _Butter-soaked snails cooked to perfection._ |
 | ![alt text](https://stardewvalleywiki.com/mediawiki/images/4/4b/Purple_Mushroom.png "Purple Mushroom") | [Purple Mushroom](https://stardewvalleywiki.com/Purple_Mushroom) | _A rare mushroom found deep in caves._ |
+<hr>
