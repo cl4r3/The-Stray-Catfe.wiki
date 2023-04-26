@@ -1,5 +1,5 @@
-<blockquote>''Meet Theo and Tabitha, a pair of twins who have just moved to the valley. Bubbly Tabitha came to Pelican Town to start a cafe with her pragmatic twin brother Theo in tow. Tabitha's go-getter attitude is inspiring, but can she really succeed on that alone? And is this really what Theo wants to do with his life? Talk to, befriend, and even romance your new neighbors to find out.''</blockquote>
-<br/>
+''Meet Theo and Tabitha, a pair of twins who have just moved to the valley. Bubbly Tabitha came to Pelican Town to start a cafe with her pragmatic twin brother Theo in tow. Tabitha's go-getter attitude is inspiring, but can she really succeed on that alone? And is this really what Theo wants to do with his life? Talk to, befriend, and even romance your new neighbors to find out.''
+<br/><br/>
 '''Tabitha'''
 <br/>Birthday: Fall 8
  • Gifts
@@ -17,8 +17,7 @@
  • Menu
  • Foraging
  • Fishing
-<br/>
 <hr>
-"The Stray Catfe"<br/>
+<sup>"The Stray Catfe"<br/>
 Created by: Sierra Schedin<br/>
-Maintained by: ch20youk/moetrash
+Maintained by: ch20youk/moetrash</sup>
