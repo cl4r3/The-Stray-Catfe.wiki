@@ -5,7 +5,7 @@ Enter the [Farm](https://stardewvalleywiki.com/The_Farm) on a [Sunny](https://st
 <summary>Details</summary>
 The farmer exits the farmhouse to find Theo on their front porch. He explains that he was just trying to get a look at the property without disturbing the farmer.
 <ul>
-<li>""You’re welcome to visit any time!"" (+25 FP)</li>
+<li>"You’re welcome to visit any time!" (+25 FP)</li>
 <li>"You shouldn’t be snooping around here without permission." (-15 FP)</li>
 </ul>
 </details>
