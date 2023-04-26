@@ -1,4 +1,4 @@
-[[Home]]
+[[Home]]<div style="clear: both;"></div>
 * Tabitha
 ** [[Tabitha: Gifts|Gifts]]
 ** [[Tabitha: Schedule|Schedule]]
