@@ -1,3 +1,5 @@
+Shown below are Tabitha's schedules prioritized highest to lowest within each season. For example, if it is raining, that schedule overrides all others.
+
 <details>
 <summary>:tulip: <b>Spring</b></summary>
 Spring 1
@@ -81,7 +83,7 @@ Regular Schedule
     </tbody>
 </table>
 </details>
-
+<hr>
 <details>
 <summary>:sunny: <b>Summer</b></summary>
 Rain
@@ -157,7 +159,7 @@ Regular Schedule
     </tbody>
 </table>
 </details>
-
+<hr>
 <details>
 <summary>:fallen_leaf: <b>Fall</b></summary>
 Rain
@@ -216,7 +218,7 @@ Regular Schedule
     </tbody>
 </table>
 </details>
-
+<hr>
 <details>
 <summary>:snowflake: <b>Winter</b></summary>
 Rain
@@ -275,7 +277,7 @@ Regular Schedule
     </tbody>
 </table>
 </details>
-
+<hr>
 <details>
 <summary><b>:heart: Marriage</b></summary>
 Monday
