@@ -9,7 +9,7 @@ Spring 1
         </tr>
         <tr>
             <td>7:00 AM</td>
-            <td>Pelican Town</td>
+            <td>Heads to bench south of Saloon</td>
         </tr>
         <tr>
             <td>9:00 AM</td>
@@ -17,7 +17,7 @@ Spring 1
         </tr>
         <tr>
             <td>12:30 PM</td>
-            <td>Pelican Town</td>
+            <td>Heads to Ice Cream Stand</td>
         </tr>
         <tr>
             <td>3:30 PM</td>
@@ -42,8 +42,20 @@ Monday
             <td>Inside café</td>
         </tr>
         <tr>
-            <td>TIME</td>
-            <td>PLACE</td>
+            <td>7:00 AM</td>
+            <td>Heads to bench south of Saloon</td>
+        </tr>
+        <tr>
+            <td>9:00 AM</td>
+            <td>Pierre's General Store</td>
+        </tr>
+        <tr>
+            <td>12:30 PM</td>
+            <td>Heads to Ice Cream Stand</td>
+        </tr>
+        <tr>
+            <td>3:30 PM</td>
+            <td>Heads home</td>
         </tr>
     </tbody>
 </table>
@@ -64,6 +76,246 @@ Regular Schedule
         </tr>
         <tr>
             <td>5:00 PM</td>
+            <td>Heads home</td>
+        </tr>
+    </tbody>
+</table>
+</details>
+
+<details>
+<summary><b>Summer</b></summary>
+Rain
+<table>
+    <tbody>
+        <tr>
+            <td>All day</td>
+            <td>Inside café</td>
+        </tr>
+    </tbody>
+</table>
+Monday
+<table>
+    <tbody>
+        <tr>
+            <td>6:00 AM</td>
+            <td>Inside café</td>
+        </tr>
+        <tr>
+            <td>7:00 AM</td>
+            <td>Heads to bench south of Saloon</td>
+        </tr>
+        <tr>
+            <td>9:00 AM</td>
+            <td>Pierre's General Store</td>
+        </tr>
+        <tr>
+            <td>12:30 PM</td>
+            <td>Heads to Ice Cream Stand</td>
+        </tr>
+        <tr>
+            <td>3:30 PM</td>
+            <td>Heads home</td>
+        </tr>
+    </tbody>
+</table>
+Thursday
+<table>
+    <tbody>
+        <tr>
+            <td>6:00 AM</td>
+            <td>Inside café</td>
+        </tr>
+        <tr>
+            <td>2:00 PM</td>
+            <td>Heads to Ice Cream Stand</td>
+        </tr>
+        <tr>
+            <td>7:00 PM</td>
+            <td>Heads home</td>
+        </tr>
+    </tbody>
+</table>
+Regular Schedule
+<table>
+    <tbody>
+        <tr>
+            <td>6:00 AM</td>
+            <td>Inside café</td>
+        </tr>
+        <tr>
+            <td>2:10 PM</td>
+            <td>Heads to Pelican Town</td>
+        </tr>
+        <tr>
+            <td>4:00 PM</td>
+            <td>Cindersap Forest (by swing)</td>
+        </tr>
+        <tr>
+            <td>5:00 PM</td>
+            <td>Heads home</td>
+        </tr>
+    </tbody>
+</table>
+</details>
+
+<details>
+<summary><b>Fall</b></summary>
+Rain
+<table>
+    <tbody>
+        <tr>
+            <td>All day</td>
+            <td>Inside café</td>
+        </tr>
+    </tbody>
+</table>
+Monday
+<table>
+    <tbody>
+        <tr>
+            <td>6:00 AM</td>
+            <td>Inside café</td>
+        </tr>
+        <tr>
+            <td>7:00 AM</td>
+            <td>Heads to bench south of Saloon</td>
+        </tr>
+        <tr>
+            <td>9:00 AM</td>
+            <td>Pierre's General Store</td>
+        </tr>
+        <tr>
+            <td>12:30 PM</td>
+            <td>Heads to Ice Cream Stand</td>
+        </tr>
+        <tr>
+            <td>3:30 PM</td>
+            <td>Heads home</td>
+        </tr>
+    </tbody>
+</table>
+Regular Schedule
+<table>
+    <tbody>
+        <tr>
+            <td>6:00 AM</td>
+            <td>Inside café</td>
+        </tr>
+        <tr>
+            <td>2:10 PM</td>
+            <td>Heads to Pelican Town</td>
+        </tr>
+        <tr>
+            <td>4:00 PM</td>
+            <td>Cindersap Forest (by swing)</td>
+        </tr>
+        <tr>
+            <td>5:00 PM</td>
+            <td>Heads home</td>
+        </tr>
+    </tbody>
+</table>
+</details>
+
+<details>
+<summary><b>Winter</b></summary>
+Rain
+<table>
+    <tbody>
+        <tr>
+            <td>All day</td>
+            <td>Inside café</td>
+        </tr>
+    </tbody>
+</table>
+Monday
+<table>
+    <tbody>
+        <tr>
+            <td>6:00 AM</td>
+            <td>Inside café</td>
+        </tr>
+        <tr>
+            <td>7:00 AM</td>
+            <td>Heads to bench south of Saloon</td>
+        </tr>
+        <tr>
+            <td>9:00 AM</td>
+            <td>Pierre's General Store</td>
+        </tr>
+        <tr>
+            <td>12:30 PM</td>
+            <td>Heads to Ice Cream Stand</td>
+        </tr>
+        <tr>
+            <td>3:30 PM</td>
+            <td>Heads home</td>
+        </tr>
+    </tbody>
+</table>
+Regular Schedule
+<table>
+    <tbody>
+        <tr>
+            <td>6:00 AM</td>
+            <td>Inside café</td>
+        </tr>
+        <tr>
+            <td>2:10 PM</td>
+            <td>Heads to Pelican Town</td>
+        </tr>
+        <tr>
+            <td>4:00 PM</td>
+            <td>Cindersap Forest (by swing)</td>
+        </tr>
+        <tr>
+            <td>5:00 PM</td>
+            <td>Heads home</td>
+        </tr>
+    </tbody>
+</table>
+</details>
+
+<details>
+<summary><b>Marriage</b></summary>
+Monday
+<table>
+    <tbody>
+        <tr>
+            <td>7:00 AM</td>
+            <td>Heads to bench south of Saloon/td>
+        </tr>
+        <tr>
+            <td>9:00 AM</td>
+            <td>Pierre's General Store</td>
+        </tr>
+        <tr>
+            <td>12:30 PM</td>
+            <td>Heads to Ice Cream Stand</td>
+        </tr>
+        <tr>
+            <td>6:30 PM</td>
+            <td>Heads home</td>
+        </tr>
+    </tbody>
+</table>
+Regular Schedule
+<table>
+    <tbody>
+        <tr>
+            <td>6:10 AM</td>
+            <td>Leaves for café</td>
+        </tr>
+        <tr>
+            <td>4:00 PM</td>
+            <td>Heads to Pelican Town</td>
+        </tr>
+        <tr>
+            <td>5:00 PM</td>
+            <td>Heads to room in café</td>
+        </tr>
+        <tr>
+            <td>6:00 PM</td>
             <td>Heads home</td>
         </tr>
     </tbody>
