@@ -6,9 +6,9 @@
 | ![alt text](https://stardewvalleywiki.com/mediawiki/images/3/3d/Complete_Breakfast.png "Complete Breakfast") | [Complete Breakfast](https://stardewvalleywiki.com/Complete_Breakfast) | _You'll feel ready to take on the world!_ | PRICE | STOCK |
 | ![alt text](https://stardewvalleywiki.com/mediawiki/images/1/12/Omelet.png "Omelet") | [Omelet](https://stardewvalleywiki.com/Omelet) | _It's super fluffy._ | PRICE | STOCK |
 | ![alt text](https://stardewvalleywiki.com/mediawiki/images/6/6b/Pancakes.png "Pancakes") | [Pancakes](https://stardewvalleywiki.com/Pancakes) | _A double stack of fluffy, soft pancakes._ | PRICE | STOCK |
-| ![alt text](IMG "Cookie") | [Cookie](https://stardewvalleywiki.com/Cookie) | _DESC_ | PRICE | STOCK |
-| ![alt text](IMG "Poppyseed Muffin") | [Poppyseed Muffin](https://stardewvalleywiki.com/Poppyseed_Muffin) | _DESC_ | PRICE | STOCK |
-| ![alt text](IMG "Maple Bar") | [Maple Bar](https://stardewvalleywiki.com/Maple_Bar) | _DESC_ | PRICE | STOCK |
+| ![alt text](https://stardewvalleywiki.com/mediawiki/images/7/70/Cookie.png "Cookie") | [Cookie](https://stardewvalleywiki.com/Cookie) | _Very chewy._ | PRICE | STOCK |
+| ![alt text](https://stardewvalleywiki.com/mediawiki/images/8/8e/Poppyseed_Muffin.png "Poppyseed Muffin") | [Poppyseed Muffin](https://stardewvalleywiki.com/Poppyseed_Muffin) | _It has a soothing effect._ | PRICE | STOCK |
+| ![alt text](https://stardewvalleywiki.com/mediawiki/images/1/18/Maple_Bar.png "Maple Bar") | [Maple Bar](https://stardewvalleywiki.com/Maple_Bar) | _It's a sweet doughnut topped with a rich maple glaze._ | PRICE | STOCK |
 | ![alt text](IMG "Plum Pudding") | [Plum Pudding](https://stardewvalleywiki.com/Plum_Pudding) | _DESC_ | PRICE | STOCK |
 | ![alt text](IMG "Rice Pudding") | [Rice Pudding](https://stardewvalleywiki.com/Rice_Pudding) | _DESC_ | PRICE | STOCK |
 | ![alt text](IMG "Pumpkin Pie") | [Pumpkin Pie](https://stardewvalleywiki.com/Pumpkin_Pie) | _DESC_ | PRICE | STOCK |
