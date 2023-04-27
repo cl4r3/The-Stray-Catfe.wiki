@@ -17,4 +17,4 @@
 | ![alt text](https://stardewvalleywiki.com/mediawiki/images/7/70/Blackberry_Cobbler.png "Blackberry Cobbler") | [Blackberry Cobbler](https://stardewvalleywiki.com/Blackberry_Cobbler) | _There's nothing quite like it._ | PRICE | STOCK |
 | ![alt text](https://stardewvalleywiki.com/mediawiki/images/8/87/Chocolate_Cake.png "Chocolate Cake") | [Chocolate Cake](https://stardewvalleywiki.com/Chocolate_Cake) | _Rich and moist with a thick fudge icing._ | <img src="https://stardewvalleywiki.com/mediawiki/images/thumb/1/10/Gold.png/36px-Gold.png" alt="Gold Icon" width="18" height="18">PRICE | STOCK |
 | ![alt text](https://stardewvalleywiki.com/mediawiki/images/3/32/Pink_Cake.png "Pink Cake") | [Pink Cake](https://stardewvalleywiki.com/Pink_Cake) | _There's little heart candies on top._ | PRICE | STOCK |
-| ![alt text](IMG "Strange Bun") | [Strange Bun](https://stardewvalleywiki.com/Strange_Bun) | _DESC_ | PRICE | STOCK |
+| ![alt text](https://stardewvalleywiki.com/mediawiki/images/5/5e/Strange_Bun.png "Strange Bun") | [Strange Bun](https://stardewvalleywiki.com/Strange_Bun) | _What's inside?_ | PRICE | STOCK |
