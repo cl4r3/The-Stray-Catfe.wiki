@@ -9,5 +9,5 @@
 ** [[Theo: Events|Events]]
 * Café
 ** [[Menu]]
-** [[Foraging]]
 ** [[Fishing]]
+** [[Foraging]]
