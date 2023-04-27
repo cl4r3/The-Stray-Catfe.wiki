@@ -24,11 +24,11 @@ Monday
         </tr>
         <tr>
             <td>10:00 AM</td>
-            <td>Pelican Town</td>
+            <td>By flowerbox northwest of town square</td>
         </tr>
         <tr>
             <td>11:30 AM</td>
-            <td>By the flowers in Pelican Town</td>
+            <td>By flower display southwest of Saloon</td>
         </tr>
         <tr>
             <td>1:30 PM</td>
@@ -65,7 +65,7 @@ Regular Schedule
         </tr>
         <tr>
             <td>2:00 PM</td>
-            <td>Pelican Town</td>
+            <td>By flowerbox northwest of town square</td>
         </tr>
         <tr>
             <td>5:00 PM</td>
@@ -107,11 +107,11 @@ Monday
         </tr>
         <tr>
             <td>10:00 AM</td>
-            <td>Pelican Town</td>
+            <td>By flowerbox northwest of town square</td>
         </tr>
         <tr>
             <td>11:30 AM</td>
-            <td>By the flowers in Pelican Town</td>
+            <td>By flower display southwest of Saloon</td>
         </tr>
         <tr>
             <td>1:30 PM</td>
@@ -186,11 +186,11 @@ Monday
         </tr>
         <tr>
             <td>10:00 AM</td>
-            <td>Pelican Town</td>
+            <td>By flowerbox northwest of town square</td>
         </tr>
         <tr>
             <td>11:30 AM</td>
-            <td>By the flowers in Pelican Town</td>
+            <td>By flower display southwest of Saloon</td>
         </tr>
         <tr>
             <td>1:30 PM</td>
