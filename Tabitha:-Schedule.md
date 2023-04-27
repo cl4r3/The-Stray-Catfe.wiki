@@ -68,11 +68,11 @@ Regular Schedule
         </tr>
         <tr>
             <td>2:10 PM</td>
-            <td>Heads to Pelican Town</td>
+            <td>Heads to Pelican Town fountain</td>
         </tr>
         <tr>
             <td>4:00 PM</td>
-            <td>Cindersap Forest (by swing)</td>
+            <td>Heads Cindersap Forest (by swing)</td>
         </tr>
         <tr>
             <td>5:00 PM</td>
@@ -144,11 +144,11 @@ Regular Schedule
         </tr>
         <tr>
             <td>2:10 PM</td>
-            <td>Heads to Pelican Town</td>
+            <td>Heads to Pelican Town fountain</td>
         </tr>
         <tr>
             <td>4:00 PM</td>
-            <td>Cindersap Forest (by swing)</td>
+            <td>Heads to Cindersap Forest (by swing)</td>
         </tr>
         <tr>
             <td>5:00 PM</td>
@@ -203,11 +203,11 @@ Regular Schedule
         </tr>
         <tr>
             <td>2:10 PM</td>
-            <td>Heads to Pelican Town</td>
+            <td>Heads to Pelican Town fountain</td>
         </tr>
         <tr>
             <td>4:00 PM</td>
-            <td>Cindersap Forest (by swing)</td>
+            <td>Heads to Cindersap Forest (by swing)</td>
         </tr>
         <tr>
             <td>5:00 PM</td>
@@ -262,11 +262,11 @@ Regular Schedule
         </tr>
         <tr>
             <td>2:10 PM</td>
-            <td>Heads to Pelican Town</td>
+            <td>Heads to Pelican Town fountain</td>
         </tr>
         <tr>
             <td>4:00 PM</td>
-            <td>Cindersap Forest (by swing)</td>
+            <td>Heads to Cindersap Forest (by swing)</td>
         </tr>
         <tr>
             <td>5:00 PM</td>
@@ -308,7 +308,7 @@ Regular Schedule
         </tr>
         <tr>
             <td>4:00 PM</td>
-            <td>Heads to Pelican Town</td>
+            <td>Heads to Pelican Town fountain</td>
         </tr>
         <tr>
             <td>5:00 PM</td>
