@@ -13,6 +13,6 @@
 * [[Theo: Events|Events]]
 <div style="clear: both;"></div>
 '''Café'''
-<br/>Insert blurb about hours here.
+<br/>The café is open every day from 7 AM till 2 PM
 * [[Menu]]
 * [[Fishing]]
