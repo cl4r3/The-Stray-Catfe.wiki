@@ -1,1 +1,1 @@
-//TODO
+Currently there are no forageable items outside the café.
