@@ -1,5 +1,5 @@
 <details>
-<summary><b>Spring</b></summary>
+<summary>:tulip: <b>Spring</b></summary>
 Spring 1
 <table>
     <tbody>
@@ -83,7 +83,7 @@ Regular Schedule
 </details>
 
 <details>
-<summary><b>Summer</b></summary>
+<summary>:sunny: <b>Summer</b></summary>
 Rain
 <table>
     <tbody>
@@ -159,7 +159,7 @@ Regular Schedule
 </details>
 
 <details>
-<summary><b>Fall</b></summary>
+<summary>:fallen_leaf: <b>Fall</b></summary>
 Rain
 <table>
     <tbody>
@@ -218,7 +218,7 @@ Regular Schedule
 </details>
 
 <details>
-<summary><b>Winter</b></summary>
+<summary>:snowflake: <b>Winter</b></summary>
 Rain
 <table>
     <tbody>
@@ -277,13 +277,13 @@ Regular Schedule
 </details>
 
 <details>
-<summary><b>Marriage</b></summary>
+<summary><b>:heart: Marriage</b></summary>
 Monday
 <table>
     <tbody>
         <tr>
             <td>7:00 AM</td>
-            <td>Heads to bench south of Saloon/td>
+            <td>Heads to bench south of Saloon</td>
         </tr>
         <tr>
             <td>9:00 AM</td>
