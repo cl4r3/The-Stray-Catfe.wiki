@@ -3,9 +3,9 @@
 | ![alt text](https://stardewvalleywiki.com/mediawiki/images/e/e9/Coffee.png "Coffee") | [Coffee](https://stardewvalleywiki.com/Coffee) | _It smells delicious. This is sure to give you a boost._ | 215g | Unlimited |
 | ![alt text](https://stardewvalleywiki.com/mediawiki/images/3/36/Triple_Shot_Espresso.png "Triple Shot Espresso") | [Triple Shot Espresso](https://stardewvalleywiki.com/Triple_Shot_Espresso) | _It's more potent than regular coffee!_ | 800g | 10 |
 | ![alt text](https://stardewvalleywiki.com/mediawiki/images/8/8f/Green_Tea.png "Green Tea") | [Green Tea](https://stardewvalleywiki.com/Green_Tea) | _A pleasant, energizing beverage made from lightly processed tea leaves._ | PRICE | STOCK |
-| ![alt text](IMG "Complete Breakfast") | [Complete Breakfast](https://stardewvalleywiki.com/Complete_Breakfast) | _DESC_ | PRICE | STOCK |
-| ![alt text](IMG "Omelet") | [Omelet](https://stardewvalleywiki.com/Omelet) | _DESC_ | PRICE | STOCK |
-| ![alt text](IMG "Pancakes") | [Pancakes](https://stardewvalleywiki.com/Pancakes) | _DESC_ | PRICE | STOCK |
+| ![alt text](https://stardewvalleywiki.com/mediawiki/images/3/3d/Complete_Breakfast.png "Complete Breakfast") | [Complete Breakfast](https://stardewvalleywiki.com/Complete_Breakfast) | _You'll feel ready to take on the world!_ | PRICE | STOCK |
+| ![alt text](https://stardewvalleywiki.com/mediawiki/images/1/12/Omelet.png "Omelet") | [Omelet](https://stardewvalleywiki.com/Omelet) | _It's super fluffy._ | PRICE | STOCK |
+| ![alt text](https://stardewvalleywiki.com/mediawiki/images/6/6b/Pancakes.png "Pancakes") | [Pancakes](https://stardewvalleywiki.com/Pancakes) | _A double stack of fluffy, soft pancakes._ | PRICE | STOCK |
 | ![alt text](IMG "Cookie") | [Cookie](https://stardewvalleywiki.com/Cookie) | _DESC_ | PRICE | STOCK |
 | ![alt text](IMG "Poppyseed Muffin") | [Poppyseed Muffin](https://stardewvalleywiki.com/Poppyseed_Muffin) | _DESC_ | PRICE | STOCK |
 | ![alt text](IMG "Maple Bar") | [Maple Bar](https://stardewvalleywiki.com/Maple_Bar) | _DESC_ | PRICE | STOCK |
