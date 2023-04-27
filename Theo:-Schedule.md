@@ -36,7 +36,7 @@ Monday
         </tr>
         <tr>
             <td>3:10 PM</td>
-            <td>Cindersap Forest</td>
+            <td>On small island in Cindersap Forest river</td>
         </tr>
         <tr>
             <td>7:30 PM</td>
