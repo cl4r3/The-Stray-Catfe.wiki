@@ -1,4 +1,20 @@
 | Image      | Name          | Description | Price | Stock |
 |:----------:|:-------------:|-------------|-------|-------|
+| ![alt text](IMG "Coffee") | [Coffe](https://stardewvalleywiki.com/Coffee) | _DESC_ | PRICE | STOCK |
+| ![alt text](IMG "Triple Shot Espresso") | [Triple Shot Espresso](https://stardewvalleywiki.com/Triple_Shot_Espresso) | _DESC_ | PRICE | STOCK |
+| ![alt text](IMG "Green Tea") | [Green Tea](https://stardewvalleywiki.com/Green_Tea) | _DESC_ | PRICE | STOCK |
+| ![alt text](IMG "Complete Breakfast") | [Complete Breakfast](https://stardewvalleywiki.com/Complete_Breakfast) | _DESC_ | PRICE | STOCK |
+| ![alt text](IMG "Omelet") | [Omelet](https://stardewvalleywiki.com/Omelet) | _DESC_ | PRICE | STOCK |
+| ![alt text](IMG "Pancakes") | [Pancakes](https://stardewvalleywiki.com/Pancakes) | _DESC_ | PRICE | STOCK |
+| ![alt text](IMG "Cookie") | [Cookie](https://stardewvalleywiki.com/Cookie) | _DESC_ | PRICE | STOCK |
+| ![alt text](IMG "Poppyseed Muffin") | [Poppyseed Muffin](https://stardewvalleywiki.com/Poppyseed Muffin) | _DESC_ | PRICE | STOCK |
+| ![alt text](IMG "Maple Bar") | [Maple Bar](https://stardewvalleywiki.com/Maple_Bar) | _DESC_ | PRICE | STOCK |
+| ![alt text](IMG "Plum Pudding") | [Plum Pudding](https://stardewvalleywiki.com/Plum_Pudding) | _DESC_ | PRICE | STOCK |
+| ![alt text](IMG "Rice Pudding") | [Rice Pudding](https://stardewvalleywiki.com/Rice_Pudding) | _DESC_ | PRICE | STOCK |
+| ![alt text](IMG "Pumpkin Pie") | [Pumpkin Pie](https://stardewvalleywiki.com/Pumpkin_Pie) | _DESC_ | PRICE | STOCK |
+| ![alt text](IMG "Rhubarb Pie") | [Rhubarb Pie](https://stardewvalleywiki.com/Rhubarb_Pie) | _DESC_ | PRICE | STOCK |
+| ![alt text](IMG "Blueberry Tart") | [Blueberry Tart](https://stardewvalleywiki.com/Blueberry_Tart) | _DESC_ | PRICE | STOCK |
+| ![alt text](IMG "Blackberry Cobbler") | [Blackberry Cobbler](https://stardewvalleywiki.com/Blackberry Cobbler) | _DESC_ | PRICE | STOCK |
 | ![alt text](https://stardewvalleywiki.com/mediawiki/images/8/87/Chocolate_Cake.png "Chocolate Cake") | [Chocolate Cake](https://stardewvalleywiki.com/Chocolate_Cake) | _Rich and moist with a thick fudge icing._ | <img src="https://stardewvalleywiki.com/mediawiki/images/thumb/1/10/Gold.png/36px-Gold.png" alt="Gold Icon" width="18" height="18">PRICE | STOCK |
 | ![alt text](https://stardewvalleywiki.com/mediawiki/images/3/32/Pink_Cake.png "Pink Cake") | [Pink Cake](https://stardewvalleywiki.com/Pink_Cake) | _There's little heart candies on top._ | PRICE | STOCK |
+| ![alt text](IMG "Strange Bun") | [Strange Bun](https://stardewvalleywiki.com/Strange_Bun) | _DESC_ | PRICE | STOCK |
