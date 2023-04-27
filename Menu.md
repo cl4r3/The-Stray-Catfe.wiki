@@ -9,9 +9,9 @@
 | ![alt text](https://stardewvalleywiki.com/mediawiki/images/7/70/Cookie.png "Cookie") | [Cookie](https://stardewvalleywiki.com/Cookie) | _Very chewy._ | PRICE | STOCK |
 | ![alt text](https://stardewvalleywiki.com/mediawiki/images/8/8e/Poppyseed_Muffin.png "Poppyseed Muffin") | [Poppyseed Muffin](https://stardewvalleywiki.com/Poppyseed_Muffin) | _It has a soothing effect._ | PRICE | STOCK |
 | ![alt text](https://stardewvalleywiki.com/mediawiki/images/1/18/Maple_Bar.png "Maple Bar") | [Maple Bar](https://stardewvalleywiki.com/Maple_Bar) | _It's a sweet doughnut topped with a rich maple glaze._ | PRICE | STOCK |
-| ![alt text](IMG "Plum Pudding") | [Plum Pudding](https://stardewvalleywiki.com/Plum_Pudding) | _DESC_ | PRICE | STOCK |
-| ![alt text](IMG "Rice Pudding") | [Rice Pudding](https://stardewvalleywiki.com/Rice_Pudding) | _DESC_ | PRICE | STOCK |
-| ![alt text](IMG "Pumpkin Pie") | [Pumpkin Pie](https://stardewvalleywiki.com/Pumpkin_Pie) | _DESC_ | PRICE | STOCK |
+| ![alt text](https://stardewvalleywiki.com/mediawiki/images/a/a0/Plum_Pudding.png "Plum Pudding") | [Plum Pudding](https://stardewvalleywiki.com/Plum_Pudding) | _A traditional holiday treat._ | PRICE | STOCK |
+| ![alt text](https://stardewvalleywiki.com/mediawiki/images/e/ec/Rice_Pudding.png "Rice Pudding") | [Rice Pudding](https://stardewvalleywiki.com/Rice_Pudding) | _It's creamy, sweet, and fun to eat._ | PRICE | STOCK |
+| ![alt text](https://stardewvalleywiki.com/mediawiki/images/7/7d/Pumpkin_Pie.png "Pumpkin Pie") | [Pumpkin Pie](https://stardewvalleywiki.com/Pumpkin_Pie) | _Silky pumpkin cream in a flakey crust._ | PRICE | STOCK |
 | ![alt text](IMG "Rhubarb Pie") | [Rhubarb Pie](https://stardewvalleywiki.com/Rhubarb_Pie) | _DESC_ | PRICE | STOCK |
 | ![alt text](IMG "Blueberry Tart") | [Blueberry Tart](https://stardewvalleywiki.com/Blueberry_Tart) | _DESC_ | PRICE | STOCK |
 | ![alt text](IMG "Blackberry Cobbler") | [Blackberry Cobbler](https://stardewvalleywiki.com/Blackberry_Cobbler) | _DESC_ | PRICE | STOCK |
