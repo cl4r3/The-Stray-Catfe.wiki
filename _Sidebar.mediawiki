@@ -11,3 +11,4 @@
 ** [[Menu]]
 ** [[Fishing]]
 ** [[Foraging]]
+* Misc.
