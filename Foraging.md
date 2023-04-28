@@ -82,16 +82,16 @@ The area surrounding the café has the same spawn settings forage and artifacts 
     </thead>
     <tbody>
         <tr>
-            <td><img src="IMG" alt="NAME"></td>
-            <td><a href="https://stardewvalleywiki.com/NA_ME">NAME</a></td>
-            <td><i>DESC</i></td>
-            <td>SPAWN %</td>
+            <td><img src="https://stardewvalleywiki.com/mediawiki/images/3/3b/Wild_Plum.png" alt="Wild Plum"></td>
+            <td><a href="https://stardewvalleywiki.com/Wild_Plum">Wild Plum</a></td>
+            <td><i>Tart and juicy with a pungent aroma.</i></td>
+            <td>60%</td>
         </tr>
         <tr>
-            <td><img src="IMG" alt="NAME"></td>
-            <td><a href="https://stardewvalleywiki.com/NA_ME">NAME</a></td>
-            <td><i>DESC</i></td>
-            <td>SPAWN %</td>
+            <td><img src="https://stardewvalleywiki.com/mediawiki/images/3/31/Hazelnut.png" alt="Hazelnut"></td>
+            <td><a href="https://stardewvalleywiki.com/Hazelnut">Hazelnut</a></td>
+            <td><i>That's one big hazelnut!</i></td>
+            <td>40%</td>
         </tr>
     </tbody>
 </table>
