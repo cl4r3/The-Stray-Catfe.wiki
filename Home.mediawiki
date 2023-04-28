@@ -16,3 +16,4 @@
 <br/>The café is open Tue-Sun from 7 AM till 2 PM.
 * [[Menu]]
 * [[Fishing]]
+* [[Foraging]]
