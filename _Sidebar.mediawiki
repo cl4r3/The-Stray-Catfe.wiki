@@ -12,3 +12,4 @@
 ** [[Fishing]]
 ** [[Foraging]]
 * Misc.
+** [[Version History]]
