@@ -13,10 +13,11 @@ Below is a list of fish that can be found in the pond outside the café.
 <br/>
 
 ### Fish from Mods
+These fish will be available in the pond if the mod they come from is also installed.
+#### <a href="https://www.nexusmods.com/stardewvalley/mods/3753">Stardew Valley Expanded</a>
 <table>
     <thead>
         <tr>
-            <th>Mod</th>
             <th>Image</th>
             <th>Name</th>
             <th>Time</th>
@@ -26,12 +27,12 @@ Below is a list of fish that can be found in the pond outside the café.
     </thead>
     <tbody>
         <tr>
-            <td colspan=1><a href="">Stardew Valley Expanded</a></td>
-            <td><img src="https://stardewvalleywiki.com/mediawiki/images/e/e1/Red_Mushroom.png" alt="Red Mushroom"></td>
-            <td><a href="https://stardewvalleywiki.com/Red_Mushroom">Red Mushroom</a></td>
-            <td>TIME</td>
-            <td>SEASON</td>
-            <td>WEATHER</td>
+            <td><img src="https://static.wikia.nocookie.net/stardew-valley-expanded/images/f/fc/Kittyfish.png/revision/latest?cb=20210228203517" alt="Kittyfish"></td>
+            <td>  <a href="https://stardew-valley-expanded.fandom.com/wiki/Kittyfish">Kittyfish</a>*  </td>
+            <td>6AM-2AM</td>
+            <td>Fall, Winter      </td>
+            <td>Any</td>
         </tr>
     </tbody>
 </table>
+* Kittyfish only available if it has been unlocked in SVE.
