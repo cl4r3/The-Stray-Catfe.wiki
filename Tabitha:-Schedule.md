@@ -329,6 +329,14 @@ Monday
             <td>3:30 PM</td>
             <td>Heads home</td>
         </tr>
+        <tr>
+            <td>7:30 PM</td>
+            <td>In room</td>
+        </tr>
+        <tr>
+            <td>8:00 PM</td>
+            <td>Goes to sleep</td>
+        </tr>
     </tbody>
 </table>
 Regular Schedule
@@ -339,7 +347,7 @@ Regular Schedule
             <td>Inside café</td>
         </tr>
         <tr>
-            <td>2:10 PM</td>
+            <td>2:00 PM</td>
             <td>Heads to Pelican Town fountain</td>
         </tr>
         <tr>
@@ -347,8 +355,16 @@ Regular Schedule
             <td>Heads to Cindersap Forest (by swing)</td>
         </tr>
         <tr>
-            <td>5:00 PM</td>
+            <td>6:00 PM</td>
             <td>Heads home</td>
+        </tr>
+        <tr>
+            <td>7:30 PM</td>
+            <td>In room</td>
+        </tr>
+        <tr>
+            <td>8:00 PM</td>
+            <td>Goes to sleep</td>
         </tr>
     </tbody>
 </table>
@@ -385,12 +401,12 @@ Regular Schedule
             <td>Leaves for café</td>
         </tr>
         <tr>
-            <td>4:00 PM</td>
+            <td>2:00 PM</td>
             <td>Heads to Pelican Town fountain</td>
         </tr>
         <tr>
             <td>5:00 PM</td>
-            <td>Heads to room in café</td>
+            <td>Heads back to café</td>
         </tr>
         <tr>
             <td>6:00 PM</td>
