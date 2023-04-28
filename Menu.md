@@ -1,4 +1,4 @@
-The Stray Catfé is open every day from 7 AM till 2 PM.
+The Stray Catfé is open Tuesday through Sunday from 7 AM till 2 PM.
 | Image      | Name          | Description | Price | Stock |
 |:----------:|:-------------:|-------------|-------|-------|
 | ![alt text](https://stardewvalleywiki.com/mediawiki/images/e/e9/Coffee.png "Coffee") | [Coffee](https://stardewvalleywiki.com/Coffee) | _It smells delicious. This is sure to give you a boost._ | <img src="https://stardewvalleywiki.com/mediawiki/images/thumb/1/10/Gold.png/36px-Gold.png" alt="Gold Icon" width="18" height="18">215g | Unlimited |
