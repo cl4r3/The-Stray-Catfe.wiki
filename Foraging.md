@@ -48,10 +48,22 @@ The area surrounding the café has the same spawn settings forage and artifacts 
     </thead>
     <tbody>
         <tr>
-            <td><img src="IMG" alt="NAME"></td>
-            <td><a href="https://stardewvalleywiki.com/NA_ME">NAME</a></td>
-            <td><i>DESC</i></td>
-            <td>SPAWN %</td>
+            <td><img src="https://stardewvalleywiki.com/mediawiki/images/d/d9/Sweet_Pea.png" alt="Sweet Pea"></td>
+            <td><a href="https://stardewvalleywiki.com/Sweet_Pea">Sweet Pea</a></td>
+            <td><i>A fragrant summer flower.</i></td>
+            <td>47%</td>
+        </tr>
+        <tr>
+            <td><img src="https://stardewvalleywiki.com/mediawiki/images/c/c6/Spice_Berry.png" alt="Spice Berry"></td>
+            <td><a href="https://stardewvalleywiki.com/Spice_Berry">Spice Berry</a></td>
+            <td><i>It fills the air with a pungent aroma.</i></td>
+            <td>27%</td>
+        </tr>
+        <tr>
+            <td><img src="https://stardewvalleywiki.com/mediawiki/images/c/c2/Grape.png" alt="Grape"></td>
+            <td><a href="https://stardewvalleywiki.com/Grape">Grape</a></td>
+            <td><i>A sweet cluster of fruit.</i></td>
+            <td>27%</td>
         </tr>
     </tbody>
 </table>
@@ -75,6 +87,12 @@ The area surrounding the café has the same spawn settings forage and artifacts 
             <td><i>DESC</i></td>
             <td>SPAWN %</td>
         </tr>
+        <tr>
+            <td><img src="IMG" alt="NAME"></td>
+            <td><a href="https://stardewvalleywiki.com/NA_ME">NAME</a></td>
+            <td><i>DESC</i></td>
+            <td>SPAWN %</td>
+        </tr>
     </tbody>
 </table>
 </details>
@@ -91,6 +109,18 @@ The area surrounding the café has the same spawn settings forage and artifacts 
         </tr>
     </thead>
     <tbody>
+        <tr>
+            <td><img src="IMG" alt="NAME"></td>
+            <td><a href="https://stardewvalleywiki.com/NA_ME">NAME</a></td>
+            <td><i>DESC</i></td>
+            <td>SPAWN %</td>
+        </tr>
+        <tr>
+            <td><img src="IMG" alt="NAME"></td>
+            <td><a href="https://stardewvalleywiki.com/NA_ME">NAME</a></td>
+            <td><i>DESC</i></td>
+            <td>SPAWN %</td>
+        </tr>
         <tr>
             <td><img src="IMG" alt="NAME"></td>
             <td><a href="https://stardewvalleywiki.com/NA_ME">NAME</a></td>
