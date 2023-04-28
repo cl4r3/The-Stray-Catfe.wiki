@@ -20,7 +20,7 @@ Monday
         </tr>
         <tr>
             <td>8:30 AM</td>
-            <td>Bus Stop</td>
+            <td>Outside café</td>
         </tr>
         <tr>
             <td>10:00 AM</td>
@@ -103,7 +103,7 @@ Monday
         </tr>
         <tr>
             <td>8:30 AM</td>
-            <td>Bus Stop</td>
+            <td>Outside café</td>
         </tr>
         <tr>
             <td>10:00 AM</td>
@@ -182,7 +182,7 @@ Monday
         </tr>
         <tr>
             <td>8:30 AM</td>
-            <td>Bus Stop</td>
+            <td>Outside café</td>
         </tr>
         <tr>
             <td>10:00 AM</td>
