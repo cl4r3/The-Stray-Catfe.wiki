@@ -1,4 +1,4 @@
-The area surrounding the café has the same spawn settings forage and artifacts as the Bus Stop from the base game.
+This page details what [Forageables](https://stardewvalleywiki.com/Foraging) and [Dig Spot Items](https://stardewvalleywiki.com/Artifact_Spot) can be found outside the café.
 
 ### Forageables
 <details>
@@ -133,4 +133,13 @@ The area surrounding the café has the same spawn settings forage and artifacts 
 
 <br/>
 
-### Artifacts 
+### Dig Spot Items 
+| Image      | Name          | Description | Spawn Chance |
+|:----------:|:-------------:|-------------|--------------|
+| ![alt text](https://stardewvalleywiki.com/mediawiki/images/e/e9/Prehistoric_Vertebra.png "Prehistoric Vertebra") | [Prehistoric Vertebra](https://stardewvalleywiki.com/Prehistoric_Vertebra) | _A segment of some prehistoric creature's spine._ | 0.7% + 3-5% |
+| ![alt text](https://stardewvalleywiki.com/mediawiki/images/7/78/Copper_Ore.png "Copper Ore") | [Copper Ore](https://stardewvalleywiki.com/Copper_Ore) | _A common ore that can be smelted into bars._ | 5-9% |
+| ![alt text](https://stardewvalleywiki.com/mediawiki/images/f/f3/Lost_Book.png "Lost Book") | [Lost Book](https://stardewvalleywiki.com/Lost_Books)* | N/A | 20% + 4-8% |
+| ![alt text](https://stardewvalleywiki.com/mediawiki/images/d/d4/Stone.png "Stone") | [Stone](https://stardewvalleywiki.com/Stone) | _A common material with many uses in crafting and building._ | 6-11% |
+| ![alt text](https://stardewvalleywiki.com/mediawiki/images/a/a2/Clay.png "Clay") | [Clay](https://stardewvalleywiki.com/Clay) | _Used in crafting and construction._ | 17-34% |  
+
+Note: Once all Lost Books have been found, any potential Lost Book is replaced by [Mixed Seeds](https://stardewvalleywiki.com/Mixed_Seeds).
