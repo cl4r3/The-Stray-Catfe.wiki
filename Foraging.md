@@ -1,5 +1,7 @@
 This page details what [Forageables](https://stardewvalleywiki.com/Foraging) and [Dig Spot Items](https://stardewvalleywiki.com/Artifact_Spot) can be found outside the café.
 
+<br/>
+
 ### Forageables
 <details>
 <summary>:tulip: <b>Spring</b></summary>
