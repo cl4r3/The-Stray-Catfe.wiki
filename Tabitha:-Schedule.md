@@ -25,6 +25,14 @@ Spring 1
             <td>3:30 PM</td>
             <td>Heads home</td>
         </tr>
+        <tr>
+            <td>7:30 PM</td>
+            <td>In room</td>
+        </tr>
+        <tr>
+            <td>8:00 PM</td>
+            <td>Goes to sleep</td>
+        </tr>
     </tbody>
 </table>
 Rain
@@ -33,6 +41,10 @@ Rain
         <tr>
             <td>All day</td>
             <td>Inside café</td>
+        </tr>
+        <tr>
+            <td>8:00 PM</td>
+            <td>Goes to sleep</td>
         </tr>
     </tbody>
 </table>
@@ -59,6 +71,14 @@ Monday
             <td>3:30 PM</td>
             <td>Heads home</td>
         </tr>
+        <tr>
+            <td>7:30 PM</td>
+            <td>In room</td>
+        </tr>
+        <tr>
+            <td>8:00 PM</td>
+            <td>Goes to sleep</td>
+        </tr>
     </tbody>
 </table>
 Regular Schedule
@@ -69,7 +89,7 @@ Regular Schedule
             <td>Inside café</td>
         </tr>
         <tr>
-            <td>2:10 PM</td>
+            <td>2:00 PM</td>
             <td>Heads to Pelican Town fountain</td>
         </tr>
         <tr>
@@ -77,8 +97,16 @@ Regular Schedule
             <td>Heads Cindersap Forest (by swing)</td>
         </tr>
         <tr>
-            <td>5:00 PM</td>
+            <td>6:00 PM</td>
             <td>Heads home</td>
+        </tr>
+        <tr>
+            <td>7:30 PM</td>
+            <td>In room</td>
+        </tr>
+        <tr>
+            <td>8:00 PM</td>
+            <td>Goes to sleep</td>
         </tr>
     </tbody>
 </table>
@@ -93,6 +121,10 @@ Rain
             <td>All day</td>
             <td>Inside café</td>
         </tr>
+        <tr>
+            <td>8:00 PM</td>
+            <td>Goes to sleep</td>
+        </tr>
     </tbody>
 </table>
 Monday
@@ -117,6 +149,14 @@ Monday
         <tr>
             <td>3:30 PM</td>
             <td>Heads home</td>
+        </tr>
+        <tr>
+            <td>7:30 PM</td>
+            <td>In room</td>
+        </tr>
+        <tr>
+            <td>8:00 PM</td>
+            <td>Goes to sleep</td>
         </tr>
     </tbody>
 </table>
@@ -132,8 +172,16 @@ Thursday
             <td>Heads to Ice Cream Stand</td>
         </tr>
         <tr>
-            <td>7:00 PM</td>
+            <td>3:30 PM</td>
             <td>Heads home</td>
+        </tr>
+        <tr>
+            <td>7:30 PM</td>
+            <td>In room</td>
+        </tr>
+        <tr>
+            <td>9:00 PM</td>
+            <td>Goes to sleep</td>
         </tr>
     </tbody>
 </table>
@@ -145,7 +193,7 @@ Regular Schedule
             <td>Inside café</td>
         </tr>
         <tr>
-            <td>2:10 PM</td>
+            <td>2:00 PM</td>
             <td>Heads to Pelican Town fountain</td>
         </tr>
         <tr>
@@ -153,8 +201,16 @@ Regular Schedule
             <td>Heads to Cindersap Forest (by swing)</td>
         </tr>
         <tr>
-            <td>5:00 PM</td>
+            <td>6:00 PM</td>
             <td>Heads home</td>
+        </tr>
+        <tr>
+            <td>7:30 PM</td>
+            <td>In room</td>
+        </tr>
+        <tr>
+            <td>8:00 PM</td>
+            <td>Goes to sleep</td>
         </tr>
     </tbody>
 </table>
@@ -168,6 +224,10 @@ Rain
         <tr>
             <td>All day</td>
             <td>Inside café</td>
+        </tr>
+        <tr>
+            <td>8:00 PM</td>
+            <td>Goes to sleep</td>
         </tr>
     </tbody>
 </table>
@@ -194,6 +254,14 @@ Monday
             <td>3:30 PM</td>
             <td>Heads home</td>
         </tr>
+        <tr>
+            <td>7:30 PM</td>
+            <td>In room</td>
+        </tr>
+        <tr>
+            <td>8:00 PM</td>
+            <td>Goes to sleep</td>
+        </tr>
     </tbody>
 </table>
 Regular Schedule
@@ -204,7 +272,7 @@ Regular Schedule
             <td>Inside café</td>
         </tr>
         <tr>
-            <td>2:10 PM</td>
+            <td>2:00 PM</td>
             <td>Heads to Pelican Town fountain</td>
         </tr>
         <tr>
@@ -212,8 +280,16 @@ Regular Schedule
             <td>Heads to Cindersap Forest (by swing)</td>
         </tr>
         <tr>
-            <td>5:00 PM</td>
+            <td>6:00 PM</td>
             <td>Heads home</td>
+        </tr>
+        <tr>
+            <td>7:30 PM</td>
+            <td>In room</td>
+        </tr>
+        <tr>
+            <td>8:00 PM</td>
+            <td>Goes to sleep</td>
         </tr>
     </tbody>
 </table>
