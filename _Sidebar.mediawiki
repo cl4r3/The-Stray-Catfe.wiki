@@ -10,3 +10,4 @@
 * Café
 ** [[Menu]]
 ** [[Fishing]]
+** [[Foraging]]
