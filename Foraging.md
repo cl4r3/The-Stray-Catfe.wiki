@@ -110,22 +110,22 @@ The area surrounding the café has the same spawn settings forage and artifacts 
     </thead>
     <tbody>
         <tr>
-            <td><img src="IMG" alt="NAME"></td>
-            <td><a href="https://stardewvalleywiki.com/NA_ME">NAME</a></td>
-            <td><i>DESC</i></td>
-            <td>SPAWN %</td>
+            <td><img src="https://stardewvalleywiki.com/mediawiki/images/2/2f/Crocus.png" alt="Crocus"></td>
+            <td><a href="https://stardewvalleywiki.com/Crocus">Crocus</a></td>
+            <td><i>A flower that can bloom in the winter.</i></td>
+            <td>42%</td>
         </tr>
         <tr>
-            <td><img src="IMG" alt="NAME"></td>
-            <td><a href="https://stardewvalleywiki.com/NA_ME">NAME</a></td>
-            <td><i>DESC</i></td>
-            <td>SPAWN %</td>
+            <td><img src="https://stardewvalleywiki.com/mediawiki/images/b/b8/Holly.png" alt="Holly"></td>
+            <td><a href="https://stardewvalleywiki.com/Holly">Holly</a></td>
+            <td><i>The leaves and bright red berries make a popular winter decoration.</i></td>
+            <td>35%</td>
         </tr>
         <tr>
-            <td><img src="IMG" alt="NAME"></td>
-            <td><a href="https://stardewvalleywiki.com/NA_ME">NAME</a></td>
-            <td><i>DESC</i></td>
-            <td>SPAWN %</td>
+            <td><img src="https://stardewvalleywiki.com/mediawiki/images/1/16/Crystal_Fruit.png" alt="Crystal Fruit"></td>
+            <td><a href="https://stardewvalleywiki.com/Crystal_Fruit">Crystal Fruit</a></td>
+            <td><i>A delicate fruit that pops up from the snow.</i></td>
+            <td>23%</td>
         </tr>
     </tbody>
 </table>
